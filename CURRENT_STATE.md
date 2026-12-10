@@ -3,7 +3,7 @@
 Start here every session: read this, MASTER_TASK_REGISTER.csv, 16_FOUNDER_DECISIONS/FOUNDER_DECISIONS_REQUIRED.md, then resume the top unblocked task.
 
 ## Ken's settings (2026-12-09)
-- Workspace: this repo (boost-seo-ops, private). Waiting on Ken to create it on GitHub; sessions cannot create repos.
+- Workspace: this repo (timberking1190/boost-seo-ops, private), pushed 2026-12-10.
 - First week: Cleared first, light audit of the other four in parallel.
 - Autonomy: auto-merge low-risk SEO fixes (titles, descriptions, schema, sitemaps, robots, alt text, internal links) when CI is green, then confirm live. New pages, copy, claims and design ask Ken.
 - Reporting: extend the existing Monday "Weekly page check" scheduled task; quiet unless there is news or a decision.

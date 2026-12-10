@@ -1,6 +1,6 @@
 # Founder decisions required (2026-12-10)
 
-1. Create the empty private repo timberking1190/boost-seo-ops on GitHub (sessions cannot create repos), then this workspace gets pushed there.
+1. DONE 2026-12-10: repo created and workspace pushed.
 2. Allow your own domains in this session's network settings (claude.ai Settings > Capabilities): clearedsport.com, grwproject.app, boostsportapps.com, bluejaysway.com, justkenking.com, pickleballer.app, officialsmindset.app. Without it, crawls run through slower fetch tools.
 3. Re-link your computer: 4 social scheduled tasks auto-disabled because the linked computer was removed.
 4. DONE 2026-12-10: Bing Webmaster Tools has all 7 sites; Cleared and Boost Sport Apps sitemaps submitted.
