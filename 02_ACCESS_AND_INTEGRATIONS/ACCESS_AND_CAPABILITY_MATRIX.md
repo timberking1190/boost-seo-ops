@@ -10,7 +10,7 @@
 | Bing Webmaster Tools | Connected and verified (in browser) | All 7 sites under coachkenking@gmail.com: bluejaysway, boostinnovation.ca, boostmindset.org, grwproject.app, justkenking, plus clearedsport.com and boostsportapps.com added 2026-12-10 with sitemaps | No API tool; read through Chrome. Spare empty Bing account exists under ken@boostinnovation.ca |
 | HubSpot / Boost CRM | Connected | Lead data for attribution | Read before writing |
 | Scheduled tasks | Connected and verified | Create/update recurring tasks | 4 social tasks disabled: the linked computer was removed |
-| Sandbox shell network | Connected but limited | npm, GitHub, boostinnovation.ca, parentmindset.app, coachmindset.app | Most of Ken's sites blocked (justkenking, bluejaysway, clearedsport, grwproject, boostsportapps, pickleballer, officialsmindset); use WebFetch or Vercel fetch instead |
+| Sandbox shell network | Connected and verified | All 7 sites reachable from the shell (Ken allowed them 2026-12-10, including www hosts) | |
 | Claude in Chrome / computer | Unavailable now | | Linked computer removed from account |
 | App Store Connect / Google Play | Unavailable | Public listings only | Needs Ken |
 | WordPress admin (boostinnovation.ca) | Unavailable directly | Public site read | Needs browser session |

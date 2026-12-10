@@ -1,7 +1,7 @@
 # Founder decisions required (2026-12-10)
 
 1. DONE 2026-12-10: repo created and workspace pushed.
-2. Allow your own domains in this session's network settings (claude.ai Settings > Capabilities): clearedsport.com, grwproject.app, boostsportapps.com, bluejaysway.com, justkenking.com, pickleballer.app, officialsmindset.app. Without it, crawls run through slower fetch tools.
+2. DONE 2026-12-10: all 7 sites allowed for direct crawls.
 3. Re-link your computer: 4 social scheduled tasks auto-disabled because the linked computer was removed.
 4. DONE 2026-12-10: Bing Webmaster Tools has all 7 sites; Cleared and Boost Sport Apps sitemaps submitted.
 5. AI training crawlers (GPTBot, ClaudeBot, Google-Extended) are allowed today on Cleared and Boost Innovation. Kept as is; say if you want training blocked while search bots stay allowed.
