@@ -1,5 +1,5 @@
 id,site,product,category,description,evidence,priority,status,acceptance,verification
-T001,grwproject.app,GRW Movement,On-page,Part 14 guide title answers the Part 14 question,GSC 106 impr pos 7.8 0 clicks,P2,Ready for deployment,Live title reads Alberta OHS Code Part 14,PR 624 auto-merge
+T001,grwproject.app,GRW Movement,On-page,Part 14 guide title answers the Part 14 question,GSC 106 impr pos 7.8 0 clicks,P2,Production verified,Live title reads Alberta OHS Code Part 14,PR 624 merged; live title checked 2026-12-10; IndexNow sent
 T002,clearedsport.com,Cleared,Domain,Verify .ca and www redirects,Vercel domains 308 path kept,P0,Production verified,308 to apex with path,Vercel fetch 2026-12-10
 T003,clearedsport.com,Cleared,Content,U SPORTS and CCAA eligibility guide for university buyers,GSC pos 7 to 10 on eligibility queries,P1,Planned,Primary-source guide live with demo CTA,
 T004,boostsportapps.com,Boost Sport Apps,Schema,Add Organization and MobileApplication JSON-LD,No JSON-LD seen on home,P2,Investigating,Valid JSON-LD matches visible apps,
