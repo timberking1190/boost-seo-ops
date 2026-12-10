@@ -13,5 +13,5 @@ Start here every session: read this, MASTER_TASK_REGISTER.csv, 16_FOUNDER_DECISI
 - Cleared: technically clean (50 pages, 50 in sitemap, one canonical per page, JSON-LD on every page, .ca and www redirect 308 to clearedsport.com). Problem is reach, not tech: 7 clicks in 90 days. Next: university eligibility content (queries at position 7 to 10).
 - GRW: PR #624 (Part 14 guide title) on auto-merge. Biggest CTR gap is homepage "grw" (ambiguous brand term, mostly noise).
 - Blue Jays Way: transaction tracker is the traffic engine (1,746 impressions, position 8.4, 0.6% CTR).
-- Boost Sport Apps: almost invisible in search (35 impressions in 90 days); no JSON-LD found on home.
+- Boost Sport Apps: almost invisible in search (35 impressions in 90 days); Organization and MobileApplication schema already present (WebFetch cannot see it; use source or raw HTML).
 - Boost Innovation: WordPress on WordPress.com (a8c CDN), Yoast schema present, AI crawlers allowed.

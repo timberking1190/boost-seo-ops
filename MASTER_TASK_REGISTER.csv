@@ -2,7 +2,7 @@ id,site,product,category,description,evidence,priority,status,acceptance,verific
 T001,grwproject.app,GRW Movement,On-page,Part 14 guide title answers the Part 14 question,GSC 106 impr pos 7.8 0 clicks,P2,Production verified,Live title reads Alberta OHS Code Part 14,PR 624 merged; live title checked 2026-12-10; IndexNow sent
 T002,clearedsport.com,Cleared,Domain,Verify .ca and www redirects,Vercel domains 308 path kept,P0,Production verified,308 to apex with path,Vercel fetch 2026-12-10
 T003,clearedsport.com,Cleared,Content,U SPORTS and CCAA eligibility guide for university buyers,GSC pos 7 to 10 on eligibility queries,P1,Planned,Primary-source guide live with demo CTA,
-T004,boostsportapps.com,Boost Sport Apps,Schema,Add Organization and MobileApplication JSON-LD,No JSON-LD seen on home,P2,Investigating,Valid JSON-LD matches visible apps,
+T004,boostsportapps.com,Boost Sport Apps,Schema,Add Organization and MobileApplication JSON-LD,No JSON-LD seen on home,P2,Rejected,Valid JSON-LD matches visible apps,Source check 2026-12-10: Organization + ItemList of 5 MobileApplication already on home and /apps; WebFetch hides script tags
 T005,all,All,Monitoring,Extend Monday task with SEO numbers and weekly report,Existing trig_01CFzpktrEy2jNP533AkEBF5,P1,In progress,Task updated and verified,
 T006,bluejaysway.com,Blue Jays Way,CTR,Transaction tracker title and description,1746 impr pos 8.4 CTR 0.6%,P2,Planned,New title live,
 T007,clearedsport.com,Cleared,Officials,Lift /platform/officials/ from position 43,180 impr pos 42.8,P2,Planned,,
